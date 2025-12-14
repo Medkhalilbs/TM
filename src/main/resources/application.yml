@@ -6,8 +6,8 @@ spring:
     name: task-manager
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/task_manager_db
-    username: postgres
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
     password: ${DB_PASSWORD}
     driver-class-name: org.postgresql.Driver
 
